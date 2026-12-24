@@ -1,0 +1,25 @@
+name: Correction
+description: A price, link or description in the list is wrong or out of date
+title: "Fix: "
+labels: ["correction"]
+body:
+  - type: input
+    id: tool
+    attributes:
+      label: Tool
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong, and what is right?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: Link to the page on the tool's website that shows the right information.
+      placeholder: https://
+    validations:
+      required: true

@@ -1,0 +1,47 @@
+name: Suggest a tool
+description: Propose a trading or investing tool for the list
+title: "Add: "
+labels: ["new tool"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Tool name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Website
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: pricing
+    attributes:
+      label: Pricing page
+      description: Link to the page that shows the price, or that says the tool is free.
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What does it do?
+      description: One or two plain sentences.
+    validations:
+      required: true
+  - type: input
+    id: section
+    attributes:
+      label: Which section fits best?
+      description: For example "Stock screeners" or "Options flow & unusual activity".
+  - type: dropdown
+    id: relation
+    attributes:
+      label: Do you work for this tool or have a stake in it?
+      options:
+        - "No"
+        - "Yes"
+    validations:
+      required: true
