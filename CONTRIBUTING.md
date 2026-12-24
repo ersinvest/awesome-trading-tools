@@ -4,7 +4,7 @@ Suggestions and corrections are welcome. Use the [issue forms](../../issues/new/
 
 ## Please do not edit README.md
 
-`README.md` is generated from the ErsInvest database, so a direct edit is overwritten at the next update. Open an issue and we add the tool or fix the entry at the source. The change then shows up here and on [ersinvest.com](https://www.ersinvest.com/).
+`README.md` is generated from a database, so a direct edit is overwritten at the next update. Open an issue and we add the tool or fix the entry at the source.
 
 ## What gets listed
 

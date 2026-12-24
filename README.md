@@ -2,8 +2,6 @@
 
 A list of 100 trading and investing tools, grouped by what they do.
 
-Maintained by [ErsInvest](https://www.ersinvest.com/), a directory of trading and investing tools. This file is generated from the same database as the site.
-
 ## Contents
 
 - [Charting & Technical Analysis](#charting--technical-analysis)
@@ -59,8 +57,6 @@ Maintained by [ErsInvest](https://www.ersinvest.com/), a directory of trading an
 
 Charting platforms, indicators and scripts, order flow and volume tools.
 
-Plans, prices and sources for these tools: [Charting & Technical Analysis on ErsInvest](https://www.ersinvest.com/categories/charting-technical-analysis/?s=gh).
-
 ### Charting platforms
 
 - [MotiveWave](https://www.motivewave.com) - Cross-platform charting with order-flow analysis.
@@ -79,8 +75,6 @@ Plans, prices and sources for these tools: [Charting & Technical Analysis on Ers
 ## Screeners & Scanners
 
 Tools that filter markets for setups: stocks, options, ETFs and crypto.
-
-Plans, prices and sources for these tools: [Screeners & Scanners on ErsInvest](https://www.ersinvest.com/categories/screeners-scanners/?s=gh).
 
 ### Stock screeners
 
@@ -113,8 +107,6 @@ Plans, prices and sources for these tools: [Screeners & Scanners on ErsInvest](h
 ## Research & Fundamentals
 
 Company research, financial statements, analyst data, filings and valuation.
-
-Plans, prices and sources for these tools: [Research & Fundamentals on ErsInvest](https://www.ersinvest.com/categories/research-fundamentals/?s=gh).
 
 ### Stock research platforms
 
@@ -159,8 +151,6 @@ Plans, prices and sources for these tools: [Research & Fundamentals on ErsInvest
 
 News feeds, economic calendars, sentiment and alternative data.
 
-Plans, prices and sources for these tools: [News & Market Intelligence on ErsInvest](https://www.ersinvest.com/categories/news-market-intelligence/?s=gh).
-
 ### News feeds & terminals
 
 - [Bloomberg Terminal](https://professional.bloomberg.com/) - Multi-asset market data and trading terminal.
@@ -174,8 +164,6 @@ Plans, prices and sources for these tools: [News & Market Intelligence on ErsInv
 ## Market Data & APIs
 
 Real-time and historical market data, fundamentals feeds and trading APIs.
-
-Plans, prices and sources for these tools: [Market Data & APIs on ErsInvest](https://www.ersinvest.com/categories/market-data-apis/?s=gh).
 
 ### Real-time market data
 
@@ -199,8 +187,6 @@ Plans, prices and sources for these tools: [Market Data & APIs on ErsInvest](htt
 
 Test strategies on historical data, with or without code, and replay markets.
 
-Plans, prices and sources for these tools: [Backtesting & Strategy Building on ErsInvest](https://www.ersinvest.com/categories/backtesting-strategy-building/?s=gh).
-
 ### No-code backtesting
 
 - [Build Alpha](https://www.buildalpha.com) - No-code strategy building and validation.
@@ -221,8 +207,6 @@ Plans, prices and sources for these tools: [Backtesting & Strategy Building on E
 
 Turn alerts and rules into orders: algo platforms, bots and trade copiers.
 
-Plans, prices and sources for these tools: [Automation & Trading Bots on ErsInvest](https://www.ersinvest.com/categories/automation-trading-bots/?s=gh).
-
 ### Algo trading platforms
 
 - [Option Alpha](https://optionalpha.com) - Options strategy automation and backtesting.
@@ -231,8 +215,6 @@ Plans, prices and sources for these tools: [Automation & Trading Bots on ErsInve
 ## Options & Derivatives
 
 Options analytics, strategy builders, dealer positioning, volatility and futures tools.
-
-Plans, prices and sources for these tools: [Options & Derivatives on ErsInvest](https://www.ersinvest.com/categories/options-derivatives/?s=gh).
 
 ### Options analytics
 
@@ -258,8 +240,6 @@ Plans, prices and sources for these tools: [Options & Derivatives on ErsInvest](
 
 Track holdings, dividends and net worth across accounts and brokers.
 
-Plans, prices and sources for these tools: [Portfolio Tracking on ErsInvest](https://www.ersinvest.com/categories/portfolio-tracking/?s=gh).
-
 ### Portfolio trackers
 
 - [Sharesight](https://www.sharesight.com) - Global investment portfolio and dividend tracking.
@@ -279,8 +259,6 @@ Plans, prices and sources for these tools: [Portfolio Tracking on ErsInvest](htt
 
 Log trades, analyze performance and size positions.
 
-Plans, prices and sources for these tools: [Trading Journals & Risk on ErsInvest](https://www.ersinvest.com/categories/trading-journals-risk/?s=gh).
-
 ### Trading journals
 
 - [Edgewonk](https://edgewonk.com) - Web-based trading journal and discipline analytics.
@@ -292,8 +270,6 @@ Plans, prices and sources for these tools: [Trading Journals & Risk on ErsInvest
 
 Capital gains, crypto tax and tax-loss harvesting tools.
 
-Plans, prices and sources for these tools: [Tax & Reporting on ErsInvest](https://www.ersinvest.com/categories/tax-reporting/?s=gh).
-
 ### Capital gains reporting
 
 - [TradeLog](https://tradelog.com) - Trader tax reporting with wash-sale adjustments.
@@ -302,8 +278,6 @@ Plans, prices and sources for these tools: [Tax & Reporting on ErsInvest](https:
 
 On-chain data, wallet tracking, DeFi and token research.
 
-Plans, prices and sources for these tools: [Crypto & On-chain Analytics on ErsInvest](https://www.ersinvest.com/categories/crypto-onchain-analytics/?s=gh).
-
 ### Wallet & whale tracking
 
 - [Nansen](https://www.nansen.ai) - On-chain wallet intelligence and trade tools.
@@ -311,8 +285,6 @@ Plans, prices and sources for these tools: [Crypto & On-chain Analytics on ErsIn
 ## AI for Markets
 
 AI-native research assistants, analysis tools, strategy builders and agents.
-
-Plans, prices and sources for these tools: [AI for Markets on ErsInvest](https://www.ersinvest.com/categories/ai-for-markets/?s=gh).
 
 ### AI research assistants
 
@@ -329,8 +301,6 @@ Plans, prices and sources for these tools: [AI for Markets on ErsInvest](https:/
 
 Open-source frameworks, libraries and research environments for quants.
 
-Plans, prices and sources for these tools: [Quant & Open-source Libraries on ErsInvest](https://www.ersinvest.com/categories/quant-open-source-libraries/?s=gh).
-
 ### Backtesting frameworks
 
 - [Backtrader](https://www.backtrader.com) - Python framework with 122+ trading indicators.
@@ -341,11 +311,9 @@ Know a tool that belongs here, or see an entry that is wrong? [Suggest a tool or
 
 ## Disclosure
 
-Every tool link in this list goes straight to the tool's own website. None of them is an affiliate link. ErsInvest maintains the list and may earn a commission from some of these tools through links on its own site; see its [affiliate disclosure](https://www.ersinvest.com/affiliate-disclosure/). A tool cannot pay to be listed here.
+Every tool link in this list goes straight to the tool's own website. None of them is an affiliate link. A tool cannot pay to be listed here.
 
 Nothing here is investment advice.
-
-For anything else, use the [contact page](https://www.ersinvest.com/contact/).
 
 ## License
 
