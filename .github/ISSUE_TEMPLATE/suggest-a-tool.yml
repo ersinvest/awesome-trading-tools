@@ -16,14 +16,6 @@ body:
       placeholder: https://
     validations:
       required: true
-  - type: input
-    id: pricing
-    attributes:
-      label: Pricing page
-      description: Link to the page that shows the price, or that says the tool is free.
-      placeholder: https://
-    validations:
-      required: true
   - type: textarea
     id: what
     attributes:

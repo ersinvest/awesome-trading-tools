@@ -1,0 +1,338 @@
+[
+  {
+    "group": "Charting & Technical Analysis",
+    "about": "Charting platforms, order flow tools, and the libraries used to draw charts and compute indicators.",
+    "sections": [
+      {
+        "id": "charting-platforms",
+        "title": "Charting platforms"
+      },
+      {
+        "id": "order-flow",
+        "title": "Order flow & volume profile"
+      },
+      {
+        "id": "tradingview-pine",
+        "title": "TradingView & Pine Script"
+      },
+      {
+        "id": "charting-libraries",
+        "title": "Charting libraries"
+      },
+      {
+        "id": "indicator-libraries",
+        "title": "Technical indicator libraries"
+      }
+    ]
+  },
+  {
+    "group": "Screeners & Scanners",
+    "about": "Tools that filter markets for setups.",
+    "sections": [
+      {
+        "id": "stock-screeners",
+        "title": "Stock screeners"
+      },
+      {
+        "id": "realtime-scanners",
+        "title": "Real-time momentum scanners"
+      },
+      {
+        "id": "options-flow",
+        "title": "Options flow & unusual activity"
+      },
+      {
+        "id": "etf-screeners",
+        "title": "ETF & fund screeners"
+      },
+      {
+        "id": "crypto-screeners",
+        "title": "Crypto screeners"
+      }
+    ]
+  },
+  {
+    "group": "Research & Fundamentals",
+    "about": "Company research, financial statements, filings, estimates and macro data.",
+    "sections": [
+      {
+        "id": "stock-research",
+        "title": "Stock research platforms"
+      },
+      {
+        "id": "financials-valuation",
+        "title": "Financials & valuation"
+      },
+      {
+        "id": "filings-ownership",
+        "title": "Filings, insiders & ownership"
+      },
+      {
+        "id": "earnings-transcripts",
+        "title": "Earnings & transcripts"
+      },
+      {
+        "id": "macro-economic",
+        "title": "Macro & economic data"
+      }
+    ]
+  },
+  {
+    "group": "News & Market Intelligence",
+    "about": "News, sentiment and alternative data.",
+    "sections": [
+      {
+        "id": "news-terminals",
+        "title": "News feeds & terminals"
+      },
+      {
+        "id": "sentiment-social",
+        "title": "Sentiment & social data"
+      },
+      {
+        "id": "alternative-data",
+        "title": "Alternative data"
+      }
+    ]
+  },
+  {
+    "group": "Market Data",
+    "about": "Data vendors, APIs and the libraries that download and store market data.",
+    "sections": [
+      {
+        "id": "market-data-apis",
+        "title": "Market data APIs & vendors"
+      },
+      {
+        "id": "fundamentals-apis",
+        "title": "Fundamentals data APIs"
+      },
+      {
+        "id": "options-data",
+        "title": "Options data"
+      },
+      {
+        "id": "crypto-data",
+        "title": "Crypto market data"
+      },
+      {
+        "id": "data-libraries",
+        "title": "Data download libraries"
+      },
+      {
+        "id": "data-storage",
+        "title": "Market data storage & infrastructure"
+      },
+      {
+        "id": "calendars-reference",
+        "title": "Calendars & reference data"
+      },
+      {
+        "id": "spreadsheet-addins",
+        "title": "Excel & spreadsheet add-ins"
+      }
+    ]
+  },
+  {
+    "group": "Trading Platforms & Broker APIs",
+    "about": "Software used to place trades and the APIs behind it.",
+    "sections": [
+      {
+        "id": "trading-platforms",
+        "title": "Trading platforms"
+      },
+      {
+        "id": "broker-apis",
+        "title": "Broker & exchange APIs"
+      },
+      {
+        "id": "broker-libraries",
+        "title": "Broker API libraries"
+      },
+      {
+        "id": "execution-fix",
+        "title": "Execution, OMS & FIX"
+      }
+    ]
+  },
+  {
+    "group": "Backtesting & Strategy Building",
+    "about": "Test strategies on historical data, with or without code.",
+    "sections": [
+      {
+        "id": "nocode-backtesting",
+        "title": "No-code backtesting"
+      },
+      {
+        "id": "backtesting-platforms",
+        "title": "Hosted backtesting platforms"
+      },
+      {
+        "id": "backtesting-frameworks",
+        "title": "Backtesting frameworks"
+      },
+      {
+        "id": "market-replay",
+        "title": "Market replay & simulators"
+      },
+      {
+        "id": "research-environments",
+        "title": "Research environments"
+      }
+    ]
+  },
+  {
+    "group": "Automation & Trading Bots",
+    "about": "Turn rules and alerts into orders.",
+    "sections": [
+      {
+        "id": "algo-platforms",
+        "title": "Algo trading platforms"
+      },
+      {
+        "id": "alert-to-order",
+        "title": "Alert-to-order & trade copiers"
+      },
+      {
+        "id": "crypto-bots",
+        "title": "Crypto trading bot platforms"
+      },
+      {
+        "id": "open-source-bots",
+        "title": "Open-source trading bots"
+      }
+    ]
+  },
+  {
+    "group": "Options & Derivatives",
+    "about": "Options analytics, pricing and positioning.",
+    "sections": [
+      {
+        "id": "options-analytics",
+        "title": "Options analytics"
+      },
+      {
+        "id": "options-strategy",
+        "title": "Options strategy builders"
+      },
+      {
+        "id": "dealer-gex",
+        "title": "Dealer positioning & GEX"
+      },
+      {
+        "id": "volatility",
+        "title": "Volatility analytics"
+      },
+      {
+        "id": "pricing-libraries",
+        "title": "Derivatives pricing libraries"
+      },
+      {
+        "id": "futures",
+        "title": "Futures & commodities"
+      }
+    ]
+  },
+  {
+    "group": "Portfolio & Risk",
+    "about": "Track holdings, measure performance, optimise and manage risk.",
+    "sections": [
+      {
+        "id": "portfolio-trackers",
+        "title": "Portfolio trackers"
+      },
+      {
+        "id": "portfolio-analysis",
+        "title": "Portfolio analysis & rebalancing"
+      },
+      {
+        "id": "portfolio-optimization",
+        "title": "Portfolio optimization libraries"
+      },
+      {
+        "id": "performance-risk",
+        "title": "Performance & risk analytics libraries"
+      },
+      {
+        "id": "trading-journals",
+        "title": "Trading journals"
+      },
+      {
+        "id": "position-sizing",
+        "title": "Position sizing & calculators"
+      }
+    ]
+  },
+  {
+    "group": "Quant Research Libraries",
+    "about": "Building blocks for quantitative research.",
+    "sections": [
+      {
+        "id": "factor-alpha",
+        "title": "Factor & alpha research"
+      },
+      {
+        "id": "time-series",
+        "title": "Time series & econometrics"
+      },
+      {
+        "id": "quant-toolkits",
+        "title": "General quant toolkits"
+      }
+    ]
+  },
+  {
+    "group": "AI for Markets",
+    "about": "Machine learning and LLM tools built for trading and research.",
+    "sections": [
+      {
+        "id": "ai-research",
+        "title": "AI research assistants"
+      },
+      {
+        "id": "ai-agents",
+        "title": "Trading agents"
+      },
+      {
+        "id": "mcp-servers",
+        "title": "MCP servers & agent skills"
+      },
+      {
+        "id": "ml-frameworks",
+        "title": "ML & RL frameworks for trading"
+      },
+      {
+        "id": "financial-llms",
+        "title": "Financial LLMs & NLP"
+      }
+    ]
+  },
+  {
+    "group": "Crypto & On-chain",
+    "about": "Crypto-specific analytics.",
+    "sections": [
+      {
+        "id": "onchain-analytics",
+        "title": "On-chain analytics"
+      },
+      {
+        "id": "crypto-portfolio",
+        "title": "Crypto portfolio trackers"
+      },
+      {
+        "id": "crypto-research",
+        "title": "Token research & market intelligence"
+      }
+    ]
+  },
+  {
+    "group": "Tax & Reporting",
+    "about": "Capital gains and tax tools.",
+    "sections": [
+      {
+        "id": "tax-tools",
+        "title": "Tax software"
+      }
+    ]
+  }
+]

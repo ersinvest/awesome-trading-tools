@@ -2,26 +2,35 @@
 
 Suggestions and corrections are welcome. Use the [issue forms](../../issues/new/choose).
 
-## Please do not edit README.md
+## How to add or fix an entry
 
-`README.md` is generated from a database, so a direct edit is overwritten at the next update. Open an issue and we add the tool or fix the entry at the source.
+`README.md` is generated, so do not edit it. Every entry is one line in [`data/tools.json`](data/tools.json):
+
+```json
+{"section": "stock-screeners", "name": "Example", "url": "https://example.com", "description": "Stock screener with technical filters"}
+```
+
+Section ids are in [`data/sections.json`](data/sections.json). Change the data file, run `python3 scripts/build.py` and send both files in a pull request. If you would rather not touch the files, open an issue and we do it.
 
 ## What gets listed
 
 - A tool for trading or investing in public markets: charting, screening, research, data, backtesting, automation, options, portfolio tracking, journaling, tax.
-- It is live, has its own website and anyone can sign up for it or download it.
-- Its pricing, or the fact that it is free, is stated on its website.
+- Commercial products, free services and open-source libraries all qualify.
+- It is live, and anyone can sign up for it, download it or install it.
+- An open-source project is maintained, not archived, and has at least 50 GitHub stars.
 
 ## What does not
 
 - Signal services, paid trading groups, courses and managed accounts.
-- Brokers and exchanges. A broker's standalone tool or API can be listed.
+- Brokers and exchanges. A broker's trading platform or API can be listed.
+- Papers, books, courses, strategy write-ups and example repositories.
+- Prediction markets, payments, wallets and blockchain developer tooling.
 - Tools that are closed, invite-only or not yet released.
 - Anything that promises returns.
 
 ## How an entry is written
 
-Each tool gets one line: its name and a short description of what it does. We write the description ourselves from the tool's website, without marketing words.
+Each tool gets one line: its name and a description of 4 to 12 words that says what it does, with no final period and no marketing words. For a library, name the language.
 
 ## Listing is free
 
