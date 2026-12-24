@@ -21,7 +21,7 @@ Suggestions and corrections are welcome. Use the [issue forms](../../issues/new/
 
 ## How an entry is written
 
-Each tool gets one row: name, a short description of what it does, the starting price and the date we checked it. We write the description ourselves from the tool's website, without marketing words. Prices come from the vendor's pricing page, not from third parties.
+Each tool gets one line: its name and a short description of what it does. We write the description ourselves from the tool's website, without marketing words.
 
 ## Listing is free
 
@@ -29,4 +29,4 @@ Nobody can pay to be added, moved up or described more favourably. If you work f
 
 ## Corrections
 
-If a price, link or description is wrong, open a correction issue with a link to the page that shows the right information.
+If a link or description is wrong, open a correction issue with a link to the page that shows the right information.

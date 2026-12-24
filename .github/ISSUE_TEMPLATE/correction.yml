@@ -1,5 +1,5 @@
 name: Correction
-description: A price, link or description in the list is wrong or out of date
+description: A link or description in the list is wrong or out of date
 title: "Fix: "
 labels: ["correction"]
 body:
