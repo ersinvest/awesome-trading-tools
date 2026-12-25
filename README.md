@@ -1,6 +1,6 @@
 # Awesome Trading Tools [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated list of 1,193 tools for traders, investors and quants: platforms, data services and open-source libraries, grouped by what they do.
+A curated list of 1,194 tools for traders, investors and quants: platforms, data services and open-source libraries, grouped by what they do.
 
 ## Contents
 
@@ -104,6 +104,7 @@ Charting platforms, order flow tools, and the libraries used to draw charts and 
 - [MyLinedChart](https://mylinedchart.com) - Desktop technical analysis charting app for Interactive Brokers users.
 - [NinjaTrader](https://ninjatrader.com) - Multi-device futures trading platform.
 - [ProRealTime](https://www.prorealtime.com) - Web charting with ProBuilder scripting and automated trading.
+- [Sidechair](https://sidechair.trading) - Web charting with Pine Script backtests, bar replay and AI tutor.
 - [Sierra Chart](https://www.sierrachart.com) - Windows charting and trading desktop.
 - [StockCharts](https://stockcharts.com) - Web charting with point-and-figure and market breadth tools.
 - [Stooq](https://stooq.com) - Free quotes, charts and downloadable historical data.

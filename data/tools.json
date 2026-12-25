@@ -13,6 +13,7 @@
 {"section": "charting-platforms", "name": "MyLinedChart", "url": "https://mylinedchart.com", "description": "Desktop technical analysis charting app for Interactive Brokers users"},
 {"section": "charting-platforms", "name": "NinjaTrader", "url": "https://ninjatrader.com", "description": "Multi-device futures trading platform"},
 {"section": "charting-platforms", "name": "ProRealTime", "url": "https://www.prorealtime.com", "description": "Web charting with ProBuilder scripting and automated trading"},
+{"section": "charting-platforms", "name": "Sidechair", "url": "https://sidechair.trading", "description": "Web charting with Pine Script backtests, bar replay and AI tutor"},
 {"section": "charting-platforms", "name": "Sierra Chart", "url": "https://www.sierrachart.com", "description": "Windows charting and trading desktop"},
 {"section": "charting-platforms", "name": "StockCharts", "url": "https://stockcharts.com", "description": "Web charting with point-and-figure and market breadth tools"},
 {"section": "charting-platforms", "name": "Stooq", "url": "https://stooq.com", "description": "Free quotes, charts and downloadable historical data"},
