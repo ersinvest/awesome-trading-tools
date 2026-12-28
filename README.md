@@ -1,6 +1,6 @@
 # Awesome Trading Tools [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated list of 1,193 tools for traders, investors and quants: platforms, data services and open-source libraries, grouped by what they do.
+A curated list of 1,194 tools for traders, investors and quants: platforms, data services and open-source libraries, grouped by what they do.
 
 ## Contents
 
@@ -1212,6 +1212,7 @@ Track holdings, measure performance, optimise and manage risk.
 - [Kinfo](https://kinfo.com) - Trading performance tracker with verified profiles.
 - [KLinePic](https://klinepic.com/) - Turns trade records into annotated candlestick review charts.
 - [Myfxbook](https://www.myfxbook.com) - Forex account analytics and verified track records.
+- [PerpLog](https://perplog.app/) - Trading journal for Hyperliquid and Bybit perps with fees and funding.
 - [StonkJournal](https://stonkjournal.com) - Free trading journal.
 - [Trade Copilot](https://tradecopilot.app/) - AI trading journal for crypto with read-only exchange connections.
 - [TradeBench](https://www.tradebench.com) - Free online trading journal.

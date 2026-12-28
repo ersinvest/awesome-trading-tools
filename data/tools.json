@@ -938,6 +938,7 @@
 {"section": "trading-journals", "name": "Kinfo", "url": "https://kinfo.com", "description": "Trading performance tracker with verified profiles"},
 {"section": "trading-journals", "name": "KLinePic", "url": "https://klinepic.com/", "description": "Turns trade records into annotated candlestick review charts"},
 {"section": "trading-journals", "name": "Myfxbook", "url": "https://www.myfxbook.com", "description": "Forex account analytics and verified track records"},
+{"section": "trading-journals", "name": "PerpLog", "url": "https://perplog.app/", "description": "Trading journal for Hyperliquid and Bybit perps with fees and funding"},
 {"section": "trading-journals", "name": "StonkJournal", "url": "https://stonkjournal.com", "description": "Free trading journal"},
 {"section": "trading-journals", "name": "Trade Copilot", "url": "https://tradecopilot.app/", "description": "AI trading journal for crypto with read-only exchange connections"},
 {"section": "trading-journals", "name": "TradeBench", "url": "https://www.tradebench.com", "description": "Free online trading journal"},
