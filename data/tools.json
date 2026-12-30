@@ -957,6 +957,7 @@
 {"section": "position-sizing", "name": "Prop Trader Compass", "url": "https://otto-ships.github.io/prop-trader-compass/", "description": "Interactive risk and payout calculator for futures and CFD prop traders"},
 {"section": "position-sizing", "name": "QuantDojo Tools Hub", "url": "https://quantdojo.ai/tools/", "description": "Web calculators for position size, Kelly, drawdown and expectancy"},
 {"section": "position-sizing", "name": "RektCalc", "url": "https://rektcalc.com", "description": "Crypto liquidation price, position size and funding rate calculators"},
+{"section": "position-sizing", "name": "RIC Forex Trading Calculators", "url": "https://ricforex.com/en/calculators.html", "description": "Forex and gold position size and drawdown recovery calculators"},
 {"section": "position-sizing", "name": "ToolsNova", "url": "https://toolsnova.net", "description": "Browser calculators for forex and gold position size, margin and pips"},
 {"section": "position-sizing", "name": "trading-risk-math", "url": "https://yuratrading.com/tools/risk-of-ruin-calculator", "description": "TypeScript library for risk of ruin and Monte Carlo simulation"},
 {"section": "factor-alpha", "name": "AlphaGen", "url": "https://github.com/ICT-FinD-Lab/alphagen", "description": "Reinforcement learning generation of formulaic alpha factor sets"},
