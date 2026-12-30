@@ -1,6 +1,6 @@
 # Awesome Trading Tools [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated list of 1,193 tools for traders, investors and quants: platforms, data services and open-source libraries, grouped by what they do.
+A curated list of 1,194 tools for traders, investors and quants: platforms, data services and open-source libraries, grouped by what they do.
 
 ## Contents
 
@@ -1234,6 +1234,7 @@ Track holdings, measure performance, optimise and manage risk.
 - [Prop Trader Compass](https://otto-ships.github.io/prop-trader-compass/) - Interactive risk and payout calculator for futures and CFD prop traders.
 - [QuantDojo Tools Hub](https://quantdojo.ai/tools/) - Web calculators for position size, Kelly, drawdown and expectancy.
 - [RektCalc](https://rektcalc.com) - Crypto liquidation price, position size and funding rate calculators.
+- [RIC Forex Trading Calculators](https://ricforex.com/en/calculators.html) - Forex and gold position size and drawdown recovery calculators.
 - [ToolsNova](https://toolsnova.net) - Browser calculators for forex and gold position size, margin and pips.
 - [trading-risk-math](https://yuratrading.com/tools/risk-of-ruin-calculator) - TypeScript library for risk of ruin and Monte Carlo simulation.
 
