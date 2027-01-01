@@ -193,6 +193,7 @@
 {"section": "financials-valuation", "name": "Intrinsic-Value-Calculator", "url": "https://github.com/akashaero/Intrinsic-Value-Calculator", "description": "Python discounted cash flow tool for estimating stock fair value"},
 {"section": "financials-valuation", "name": "ROIC.ai", "url": "https://www.roic.ai/", "description": "Financial statements and market data API"},
 {"section": "financials-valuation", "name": "StockCheck", "url": "https://www.getstockcheck.com/en", "description": "Stock health checks, accounting red flags and historical valuation percentiles"},
+{"section": "financials-valuation", "name": "Studying Stocks", "url": "https://studyingstocks.com", "description": "DCF fair value and eight-year fundamentals for US-listed stocks"},
 {"section": "financials-valuation", "name": "ValueInvest", "url": "https://github.com/wangzhe3224/valueinvest", "description": "Python library for stock valuation with Graham, DCF and DDM"},
 {"section": "financials-valuation", "name": "ValueInvesting.io", "url": "https://valueinvesting.io/", "description": "Global stock valuation and filings research"},
 {"section": "filings-ownership", "name": "13F Insight", "url": "https://13finsight.com/", "description": "Tracker for institutional 13F holdings and position changes"},
