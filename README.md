@@ -1,6 +1,6 @@
 # Awesome Trading Tools [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated list of 1,193 tools for traders, investors and quants: platforms, data services and open-source libraries, grouped by what they do.
+A curated list of 1,194 tools for traders, investors and quants: platforms, data services and open-source libraries, grouped by what they do.
 
 ## Contents
 
@@ -325,6 +325,7 @@ Company research, financial statements, filings, estimates and macro data.
 - [Intrinsic-Value-Calculator](https://github.com/akashaero/Intrinsic-Value-Calculator) - Python discounted cash flow tool for estimating stock fair value.
 - [ROIC.ai](https://www.roic.ai/) - Financial statements and market data API.
 - [StockCheck](https://www.getstockcheck.com/en) - Stock health checks, accounting red flags and historical valuation percentiles.
+- [Studying Stocks](https://studyingstocks.com) - DCF fair value and eight-year fundamentals for US-listed stocks.
 - [ValueInvest](https://github.com/wangzhe3224/valueinvest) - Python library for stock valuation with Graham, DCF and DDM.
 - [ValueInvesting.io](https://valueinvesting.io/) - Global stock valuation and filings research.
 
